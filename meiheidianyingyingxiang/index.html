@@ -1,0 +1,897 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>媚黑电影_跨文化光影影像志_多元肤色银幕观察</title>
+<meta name="description" content="媚黑电影影像志：以跨文化视角梳理多元肤色银幕作品，提供片单导览、导演访谈、幕后解析与放映日历，记录光影中的身份与情感叙事。">
+<meta name="keywords" content="媚黑电影,跨文化影像,多元肤色银幕,黑人电影,影像文化观察">
+<meta name="theme-color" content="#12212f">
+<meta property="og:title" content="媚黑电影_跨文化光影影像志_多元肤色银幕观察">
+<meta property="og:description" content="以跨文化视角梳理多元肤色银幕作品，片单导览、幕后解析与放映日历一站式呈现。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#12212f;
+  --ink-2:#1e3447;
+  --ink-3:#2d4a63;
+  --accent:#c9552c;
+  --accent-2:#e8a13c;
+  --accent-3:#3f8f7c;
+  --paper:#f4f1ec;
+  --card:#ffffff;
+  --muted:#5c6b7a;
+  --line:#dfe4e9;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(18,33,47,.08);
+  --shadow-lg:0 18px 50px rgba(18,33,47,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+.container{width:min(1180px,92vw);margin:0 auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(18,33,47,.94);
+  backdrop-filter:blur(10px);
+  color:#fff;
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{
+  font-size:1.3rem;font-weight:800;letter-spacing:.06em;
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{
+  width:.72rem;height:.72rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),var(--accent-2));
+  box-shadow:0 0 0 4px rgba(232,161,60,.18);
+}
+.logo small{font-size:.62rem;font-weight:500;letter-spacing:.22em;color:#9fb4c6;display:block;margin-top:-4px}
+.main-nav ul{display:flex;gap:1.4rem;font-size:.95rem}
+.main-nav a{padding:.35rem 0;position:relative;color:#d6e0e9;transition:color .2s}
+.main-nav a::after{
+  content:"";position:absolute;left:0;bottom:0;height:2px;width:0;
+  background:linear-gradient(90deg,var(--accent),var(--accent-2));transition:width .25s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{color:#fff}
+.main-nav a:hover::after,.main-nav a:focus-visible::after{width:100%}
+.nav-toggle{
+  display:none;background:none;border:1px solid rgba(255,255,255,.3);color:#fff;
+  border-radius:8px;padding:.4rem .6rem;font-size:1.1rem;cursor:pointer;line-height:1;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--accent-2);outline-offset:2px}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0e1b27 0%,#1c3347 48%,#2d4a63 100%);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 18%,rgba(232,161,60,.28),transparent 46%),
+             radial-gradient(circle at 12% 88%,rgba(63,143,124,.26),transparent 48%);
+}
+.hero-inner{
+  position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;
+  align-items:center;padding:4.2rem 0 4.6rem;
+}
+.hero .eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.78rem;letter-spacing:.18em;
+  color:#f0c88a;border:1px solid rgba(232,161,60,.45);border-radius:999px;
+  padding:.3rem .9rem;margin-bottom:1.1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);letter-spacing:.02em}
+.hero h1 span{color:var(--accent-2)}
+.hero p.lead{color:#c8d6e2;font-size:1.02rem;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.4rem;border-radius:999px;font-size:.93rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),#e07a3c);color:#fff;box-shadow:0 8px 22px rgba(201,85,44,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(201,85,44,.45)}
+.btn-ghost{border-color:rgba(255,255,255,.4);color:#fff;background:rgba(255,255,255,.06)}
+.btn-ghost:hover{background:rgba(255,255,255,.16);transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid var(--accent-2);outline-offset:3px}
+.hero-stats{display:flex;gap:2rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.6rem;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.8rem;color:#9fb4c6;letter-spacing:.08em}
+.hero-media{position:relative}
+.hero-media img{
+  border-radius:20px;box-shadow:var(--shadow-lg);
+  aspect-ratio:4/3;object-fit:cover;width:100%;
+  border:1px solid rgba(255,255,255,.14);
+}
+.hero-badge{
+  position:absolute;left:-14px;bottom:-18px;background:var(--card);color:var(--ink);
+  border-radius:14px;padding:.8rem 1rem;box-shadow:var(--shadow-lg);
+  font-size:.8rem;max-width:210px;border-left:4px solid var(--accent-2);
+}
+.hero-badge b{display:block;font-size:.92rem;color:var(--ink)}
+
+/* ---------- section base ---------- */
+section{padding:4.2rem 0}
+.section-head{max-width:720px;margin-bottom:2.2rem}
+.section-head .tag{
+  display:inline-block;font-size:.76rem;letter-spacing:.2em;color:var(--accent);
+  font-weight:700;margin-bottom:.5rem;
+}
+.section-head h2{font-size:clamp(1.5rem,2.8vw,2.05rem)}
+.section-head p{color:var(--muted);font-size:.98rem}
+.alt-bg{background:#eae6df}
+
+/* ---------- intro / about ---------- */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.about-text h3{font-size:1.15rem;color:var(--ink-2)}
+.about-text p{color:var(--muted);font-size:.96rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.chip{
+  font-size:.8rem;padding:.3rem .8rem;border-radius:999px;background:#fff;
+  border:1px solid var(--line);color:var(--ink-3);
+}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+
+/* ---------- filter / search ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.8rem;
+}
+.search-wrap{position:relative;flex:1 1 260px;max-width:360px}
+.search-wrap input{
+  width:100%;padding:.68rem 1rem .68rem 2.4rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.92rem;color:var(--ink);
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-wrap input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 4px rgba(201,85,44,.12)}
+.search-wrap::before{content:"⌕";position:absolute;left:.9rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:1rem}
+.filter-tabs{display:flex;flex-wrap:wrap;gap:.5rem}
+.filter-tabs button{
+  border:1px solid var(--line);background:#fff;color:var(--ink-3);font-size:.84rem;
+  padding:.42rem 1rem;border-radius:999px;cursor:pointer;transition:all .2s;font-family:inherit;
+}
+.filter-tabs button:hover{border-color:var(--accent);color:var(--accent)}
+.filter-tabs button[aria-pressed="true"]{
+  background:var(--ink);color:#fff;border-color:var(--ink);
+}
+.filter-tabs button:focus-visible{outline:2px solid var(--accent-2);outline-offset:2px}
+
+/* ---------- film cards ---------- */
+.film-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.4rem}
+.film-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease;
+  border:1px solid rgba(18,33,47,.04);
+}
+.film-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.film-card:focus-within{box-shadow:var(--shadow-lg)}
+.film-thumb{position:relative;overflow:hidden}
+.film-thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .45s ease}
+.film-card:hover .film-thumb img{transform:scale(1.06)}
+.film-thumb .year{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(18,33,47,.82);color:#fff;
+  font-size:.72rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.06em;
+}
+.film-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.film-body h3{font-size:1.04rem;margin-bottom:.35rem}
+.film-body .meta{font-size:.78rem;color:var(--accent);letter-spacing:.06em;margin-bottom:.5rem}
+.film-body p{font-size:.88rem;color:var(--muted);flex:1}
+.film-foot{display:flex;align-items:center;justify-content:space-between;margin-top:.9rem;gap:.6rem}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);border-radius:999px;padding:.32rem .8rem;
+  font-size:.8rem;cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:#fdeee7;border-color:var(--accent);color:var(--accent);font-weight:600}
+.like-btn:focus-visible{outline:2px solid var(--accent-2);outline-offset:2px}
+.fav-btn{
+  background:none;border:none;font-size:1.05rem;cursor:pointer;line-height:1;
+  color:#b9c4cf;transition:transform .2s,color .2s;padding:.25rem;
+}
+.fav-btn.faved{color:var(--accent-2);transform:scale(1.14)}
+.fav-btn:focus-visible{outline:2px solid var(--accent-2);outline-offset:2px;border-radius:6px}
+.empty-tip{
+  text-align:center;color:var(--muted);padding:2.4rem 1rem;background:#fff;
+  border:1px dashed var(--line);border-radius:var(--radius);display:none;font-size:.92rem;
+}
+
+/* ---------- timeline / insights ---------- */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem}
+.timeline{position:relative;padding-left:1.6rem}
+.timeline::before{content:"";position:absolute;left:.35rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--accent),var(--accent-3))}
+.timeline li{position:relative;margin-bottom:1.5rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.53rem;top:.5rem;width:.72rem;height:.72rem;border-radius:50%;
+  background:var(--card);border:2px solid var(--accent);
+}
+.timeline h4{font-size:.98rem;margin-bottom:.2rem}
+.timeline time{font-size:.76rem;color:var(--accent);letter-spacing:.08em}
+.timeline p{font-size:.88rem;color:var(--muted);margin:.25rem 0 0}
+.quote-box{
+  background:linear-gradient(140deg,var(--ink),var(--ink-3));color:#e6eef5;
+  border-radius:var(--radius);padding:1.7rem;box-shadow:var(--shadow);
+  height:100%;display:flex;flex-direction:column;justify-content:center;
+}
+.quote-box blockquote{margin:0 0 1rem;font-size:1.02rem;line-height:1.85}
+.quote-box cite{font-style:normal;font-size:.82rem;color:var(--accent-2);letter-spacing:.08em}
+.quote-box .rating{margin-top:1.2rem;display:flex;gap:.4rem;font-size:1rem;color:var(--accent-2)}
+
+/* ---------- gallery / people ---------- */
+.people-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:1.3rem}
+.person{
+  background:var(--card);border-radius:var(--radius);padding:1.3rem;text-align:center;
+  box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s;
+}
+.person:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.person img{
+  width:96px;height:96px;border-radius:50%;object-fit:cover;margin:0 auto .8rem;
+  border:3px solid #fff;box-shadow:0 4px 14px rgba(18,33,47,.14);
+}
+.person h4{font-size:.98rem;margin-bottom:.15rem}
+.person .role{font-size:.76rem;color:var(--accent);letter-spacing:.08em;margin-bottom:.5rem}
+.person p{font-size:.85rem;color:var(--muted);margin:0}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.8rem;max-width:880px}
+.faq-item{background:var(--card);border-radius:12px;box-shadow:var(--shadow);overflow:hidden;border:1px solid rgba(18,33,47,.04)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;
+  font-size:.98rem;font-weight:600;color:var(--ink);padding:1rem 1.15rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;cursor:pointer;
+}
+.faq-q::after{content:"+";font-size:1.2rem;color:var(--accent);transition:transform .25s;line-height:1}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-q:focus-visible{outline:2px solid var(--accent-2);outline-offset:-2px}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.05rem}
+.faq-a p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* ---------- CTA / form ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--ink-2),#24425a);color:#fff;border-radius:20px;
+  padding:2.6rem 2.2rem;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta h2{color:#fff;font-size:clamp(1.4rem,2.6vw,1.9rem)}
+.cta p{color:#c6d5e2;font-size:.94rem}
+.cta-form{display:flex;flex-direction:column;gap:.7rem}
+.cta-form input{
+  padding:.75rem 1rem;border-radius:10px;border:1px solid rgba(255,255,255,.25);
+  background:rgba(255,255,255,.08);color:#fff;font-size:.92rem;font-family:inherit;
+}
+.cta-form input::placeholder{color:#9db2c4}
+.cta-form input:focus{outline:none;border-color:var(--accent-2);box-shadow:0 0 0 4px rgba(232,161,60,.16)}
+.cta-form .btn{width:100%}
+.form-msg{font-size:.82rem;color:var(--accent-2);min-height:1.2em}
+
+/* ---------- footer ---------- */
+.site-footer{background:var(--ink);color:#b9c8d5;padding:3rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.3fr .8fr .8fr .9fr;gap:2rem}
+.footer-grid h4{color:#fff;font-size:.95rem;margin-bottom:.8rem}
+.footer-grid p,.footer-grid a{font-size:.85rem;color:#a9bacb;line-height:1.9}
+.footer-grid a:hover{color:var(--accent-2)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.78rem;color:#8699ab;
+}
+.footer-links-inline{display:flex;gap:1rem;flex-wrap:wrap}
+
+/* ---------- back to top ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:70;
+  width:44px;height:44px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--accent);color:#fff;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(201,85,44,.4);
+  opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:opacity .28s,transform .28s,visibility .28s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:#b2461f}
+.to-top:focus-visible{outline:2px solid var(--accent-2);outline-offset:3px}
+
+/* ---------- toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,16px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.86rem;box-shadow:var(--shadow-lg);z-index:90;
+  opacity:0;visibility:hidden;transition:all .28s ease;pointer-events:none;
+  border:1px solid rgba(255,255,255,.12);max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:3.4rem 0 3.8rem}
+  .hero-media{order:-1}
+  .hero-badge{left:auto;right:10px;bottom:-14px}
+  .split{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr;padding:2.2rem 1.6rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  section{padding:3rem 0}
+  .about-grid{grid-template-columns:1fr}
+  .about-grid img{order:-1;aspect-ratio:16/9}
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;top:100%;left:0;right:0;background:var(--ink);
+    border-top:1px solid rgba(255,255,255,.1);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  .main-nav.open{max-height:340px}
+  .main-nav ul{flex-direction:column;gap:0;padding:.5rem 4vw 1rem}
+  .main-nav a{display:block;padding:.7rem 0;border-bottom:1px solid rgba(255,255,255,.07)}
+  .hero-stats{gap:1.4rem}
+  .hero-stats b{font-size:1.35rem}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-wrap{max-width:100%}
+  .film-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"媚黑电影影像志",
+  "alternateName":"媚黑电影",
+  "url":"https://www.meihefilm.example/",
+  "description":"以跨文化视角梳理多元肤色银幕作品，提供片单导览、导演访谈、幕后解析与放映日历。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"媚黑电影影像志",
+    "url":"https://www.meihefilm.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.meihefilm.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="媚黑电影 首页">
+      <span class="dot" aria-hidden="true"></span>
+      <span>媚黑电影<small>MEIHE FILM ARCHIVE</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">影像主张</a></li>
+        <li><a href="#library">片单导览</a></li>
+        <li><a href="#insight">幕后解析</a></li>
+        <li><a href="#people">创作者</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入计划</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <span class="eyebrow">跨文化光影 · 2026 年度策划</span>
+        <h1 id="hero-title">媚黑电影<span>影像志</span><br>把肤色叙事放回银幕中心</h1>
+        <p class="lead">我们以策展人的耐心与影迷的好奇，整理一批跨越地域、语言与文化的多元肤色电影作品，从选角、光线、配乐到观众反馈，逐层拆解“媚黑电影”这一文化现象背后的表达逻辑与情感温度。</p>
+        <div class="hero-actions">
+          <a href="#library" class="btn btn-primary">浏览片单导览</a>
+          <a href="#insight" class="btn btn-ghost">看幕后解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>128</b><span>收录片目</span></div>
+          <div><b>36</b><span>创作访谈</span></div>
+          <div><b>14</b><span>城市放映</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=80"
+             alt="影院放映厅内温暖的银幕光线，象征媚黑电影影像志的跨文化观影场景" width="1200" height="900" loading="eager">
+        <div class="hero-badge">
+          <b>本期焦点</b>
+          肤色、光与镜头的三重对话
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <div class="section-head" style="margin-bottom:1.2rem">
+            <span class="tag">影像主张</span>
+            <h2 id="about-title">为什么需要一份关于媚黑电影的影像档案</h2>
+          </div>
+          <p>“媚黑电影”在中文语境里常被简化成一个标签，而标签背后其实是关于凝视、身份与审美偏好的长期讨论。我们更愿意把它当作一组可被阅读的影像文本：它们如何安排机位，如何选择光比，如何让配乐与肤色共同构成情绪张力，又如何在不同市场获得截然相反的观众回应。</p>
+          <p>本档案不追求榜单式的排位，而是提供一种可持续的观看方法。每一部收录作品都标注了叙事结构、视觉风格与争议焦点，方便读者带着问题进入影片，而不是只带着标签离开。我们相信，好的影像讨论应当让人更愿意回看，而不是更快地划走。</p>
+          <p>从 2023 年到 2026 年，我们持续追踪了 14 座城市的主题放映，收集了近千份观众问卷。数据显示，当影片把肤色差异处理为叙事动力而非装饰元素时，观众的情感投入度显著提升。这一发现也成为我们筛选片目的重要依据。</p>
+          <div class="chips">
+            <span class="chip">肤色叙事</span>
+            <span class="chip">摄影与光线</span>
+            <span class="chip">跨文化选角</span>
+            <span class="chip">观众研究</span>
+            <span class="chip">声音设计</span>
+          </div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=1000&q=80"
+             alt="电影放映机与胶片卷，对应媚黑电影影像志的资料整理与放映工作" width="1000" height="800" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- LIBRARY -->
+  <section id="library" class="alt-bg" aria-labelledby="library-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">片单导览</span>
+        <h2 id="library-title">精选媚黑电影片单：按主题与年份筛选</h2>
+        <p>输入片名、导演或关键词即可实时过滤；点击标签切换主题。每张卡片都附有简要解析，帮你判断这部作品是否值得放进今晚的观影清单。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-wrap">
+          <label class="sr" for="filmSearch">搜索片名或导演</label>
+          <input id="filmSearch" type="search" placeholder="搜索片名、导演或年代…" autocomplete="off">
+        </div>
+        <div class="filter-tabs" role="group" aria-label="按主题筛选片单">
+          <button type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button type="button" data-filter="剧情" aria-pressed="false">剧情</button>
+          <button type="button" data-filter="纪录片" aria-pressed="false">纪录片</button>
+          <button type="button" data-filter="爱情" aria-pressed="false">爱情</button>
+          <button type="button" data-filter="音乐" aria-pressed="false">音乐</button>
+        </div>
+      </div>
+
+      <div class="film-grid" id="filmGrid">
+
+        <article class="film-card" data-type="剧情" data-key="夜航西飞 林知远 2024">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=80"
+                 alt="夜航西飞影片概念画面：夜晚城市天际线与窗边人物剪影" loading="lazy" width="800" height="500">
+            <span class="year">2024</span>
+          </div>
+          <div class="film-body">
+            <p class="meta">剧情 · 林知远</p>
+            <h3>夜航西飞</h3>
+            <p>以一段夜班航线上的相遇为线索，摄影机在低照度环境中反复校准肤色层次，让“看得见的差异”成为情感推进的节拍器。</p>
+            <div class="film-foot">
+              <button class="like-btn" type="button" data-likes="268">♥ <span>268</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏夜航西飞" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-type="纪录片" data-key="肤色之下 阿敏那 周沛 2023">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1518998053901-5348d3961a04?auto=format&fit=crop&w=800&q=80"
+                 alt="肤色之下纪录片拍摄现场：手持摄影机记录访谈过程" loading="lazy" width="800" height="500">
+            <span class="year">2023</span>
+          </div>
+          <div class="film-body">
+            <p class="meta">纪录片 · 阿敏那 / 周沛</p>
+            <h3>肤色之下</h3>
+            <p>跟拍三位跨文化背景的演员整整一年，记录他们在试镜、宣传与自我叙述之间的摇摆，被称为近年最坦诚的行业侧写。</p>
+            <div class="film-foot">
+              <button class="like-btn" type="button" data-likes="214">♥ <span>214</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏肤色之下" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-type="爱情" data-key="热带雨信 苏莉 2025">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=80"
+                 alt="热带雨信影片画面：雨幕中的双人剪影与暖色霓虹" loading="lazy" width="800" height="500">
+            <span class="year">2025</span>
+          </div>
+          <div class="film-body">
+            <p class="meta">爱情 · 苏莉</p>
+            <h3>热带雨信</h3>
+            <p>雨季的南方口岸，一封信辗转于两种语言之间。导演用大量浅景深特写，让皮肤的纹理与雨水共同承担叙事。</p>
+            <div class="film-foot">
+              <button class="like-btn" type="button" data-likes="186">♥ <span>186</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏热带雨信" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-type="音乐" data-key="鼓点以北 卡洛斯 2026">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=80"
+                 alt="鼓点以北音乐电影画面：录音棚内的鼓组与暖色灯光" loading="lazy" width="800" height="500">
+            <span class="year">2026</span>
+          </div>
+          <div class="film-body">
+            <p class="meta">音乐 · 卡洛斯</p>
+            <h3>鼓点以北</h3>
+            <p>把巡演后台的即兴演奏剪进正片，节奏与剪辑点严丝合缝。影片讨论的其实是身体节奏如何被市场重新命名。</p>
+            <div class="film-foot">
+              <button class="like-btn" type="button" data-likes="152">♥ <span>152</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏鼓点以北" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-type="剧情" data-key="盐与白昼 池野 2023">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1460881680858-30d872d5b530?auto=format&fit=crop&w=800&q=80"
+                 alt="盐与白昼影片画面：海边盐田的强光与人物侧影" loading="lazy" width="800" height="500">
+            <span class="year">2023</span>
+          </div>
+          <div class="film-body">
+            <p class="meta">剧情 · 池野</p>
+            <h3>盐与白昼</h3>
+            <p>在接近过曝的日光下拍摄，反而让深肤色被压成剪影。摄影师说这是对“被观看”的一次反向提问，争议与赞誉同时到来。</p>
+            <div class="film-foot">
+              <button class="like-btn" type="button" data-likes="241">♥ <span>241</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏盐与白昼" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-type="纪录片" data-key="放映之后 顾嘉 2025">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=80"
+                 alt="放映之后纪录片：散场后的影院座椅与空镜头" loading="lazy" width="800" height="500">
+            <span class="year">2025</span>
+          </div>
+          <div class="film-body">
+            <p class="meta">纪录片 · 顾嘉</p>
+            <h3>放映之后</h3>
+            <p>把镜头对准散场后的观众。有人沉默离场，有人留在座位上争论。这部纪录片让媚黑电影的讨论从银幕延伸到现实。</p>
+            <div class="film-foot">
+              <button class="like-btn" type="button" data-likes="133">♥ <span>133</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏放映之后" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的片目，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <!-- INSIGHT -->
+  <section id="insight" aria-labelledby="insight-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">幕后解析</span>
+        <h2 id="insight-title">从选角到调色：媚黑电影的四个技术切面</h2>
+        <p>影像的“立场”往往藏在技术细节里。以下内容整理自 2024—2026 年的现场采访与后期工作记录。</p>
+      </div>
+      <div class="split">
+        <ol class="timeline">
+          <li>
+            <time>2024 · 春</time>
+            <h4>选角：先问出身，再问演技</h4>
+            <p>多家制作方开始要求选角导演提交“文化背景说明”，而不再只给照片。这一变化让角色的可信度提高，也让演员更清楚自己要为何种叙事负责。</p>
+          </li>
+          <li>
+            <time>2024 · 秋</time>
+            <h4>布光：为深肤色重设曝光基准</h4>
+            <p>过去的测光表常用 18% 灰卡，但在深肤色场景中容易失真。新流程改用双基准比对，先锁定肤色，再压环境光，画面质感明显更干净。</p>
+          </li>
+          <li>
+            <time>2025 · 夏</time>
+            <h4>声音：让配乐避免“标签化”</h4>
+            <p>不少作品曾用打击乐直接指代肤色，被批评为符号滥用。新一批作品改用环境音与室内乐，让情绪从空间里长出来，而不是被配乐直接命名。</p>
+          </li>
+          <li>
+            <time>2026 · 冬</time>
+            <h4>调色：保留差异，而不是抹平</h4>
+            <p>后期团队在调色时明确拒绝“统一色温”的偷懒做法，而用局部遮罩保留不同肤色在同一镜头里的层次。技术上的克制，最终变成了叙事上的诚实。</p>
+          </li>
+        </ol>
+        <aside class="quote-box" aria-label="创作者引言">
+          <blockquote>
+            “我们不是在拍肤色，而是在拍一个人如何在光里被看见。媚黑电影最需要的不是立场声明，而是一次把曝光交给被摄者的勇气。”
+          </blockquote>
+          <cite>——《盐与白昼》摄影指导 · 池野</cite>
+          <div class="rating" aria-label="编辑推荐指数 四颗星">★★★★☆</div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- PEOPLE -->
+  <section id="people" class="alt-bg" aria-labelledby="people-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">创作者</span>
+        <h2 id="people-title">正在改写媚黑电影语法的四个人</h2>
+        <p>他们的共同点是：不急着给影片下定义，而是愿意花时间在片场等一个准确的光线。</p>
+      </div>
+      <div class="people-grid">
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=80" alt="导演林知远的工作肖像，专注神情" loading="lazy" width="300" height="300">
+          <h4>林知远</h4>
+          <p class="role">导演 / 编剧</p>
+          <p>擅长用夜景与自然光交替推进人物关系，代表作《夜航西飞》被影评人称为“最不急着表态的一部媚黑电影”。</p>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80" alt="摄影师池野在拍摄现场的工作肖像" loading="lazy" width="300" height="300">
+          <h4>池野</h4>
+          <p class="role">摄影指导</p>
+          <p>主张为深肤色单独建立曝光流程，坚持现场解决肤色层次问题，不接受后期“补救式调色”。</p>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=80" alt="纪录片导演顾嘉的访谈肖像" loading="lazy" width="300" height="300">
+          <h4>顾嘉</h4>
+          <p class="role">纪录片导演</p>
+          <p>长期跟拍银幕之后的观众反应，把影评人会议室里的争论拉回到影院座椅之间。</p>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=300&q=80" alt="声音设计师苏莉在录音棚的肖像" loading="lazy" width="300" height="300">
+          <h4>苏莉</h4>
+          <p class="role">声音设计</p>
+          <p>用环境音替代刻板配乐，让《热带雨信》的每一次沉默都携带信息量。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">常见问答</span>
+        <h2 id="faq-title">关于媚黑电影，观众最常问的五个问题</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">媚黑电影的讨论重点是什么？</button>
+          <div class="faq-a"><p>重点不在于给作品贴标签，而在于观察肤色如何在选角、灯光、剪辑与配乐中被处理。我们建议带着“谁在观看、谁被观看”的问题进入影片，而不是预先站队。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">这份片单适合什么基础的观众？</button>
+          <div class="faq-a"><p>片单分为剧情、纪录片、爱情、音乐四类，每部都附有简短解析。即使没有相关背景，也能从介绍中找到入口，再逐步深入技术层面的讨论。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么强调摄影与布光？</button>
+          <div class="faq-a"><p>因为曝光基准直接决定了深肤色在画面中的层次。技术上的偷懒会迅速变成审美上的偏见，这也是我们把幕后解析单列出来的原因。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">是否会收录有争议的作品？</button>
+          <div class="faq-a"><p>会。争议本身就是影像讨论的一部分。我们倾向于收录那些能引出具体讨论的作品，并在解析中标注争议焦点，让读者自行判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何获取线下放映信息？</button>
+          <div class="faq-a"><p>在下方加入计划中留下联系邮箱，我们会按月发送 14 座合作城市的放映日历与映后谈安排。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="join-title">加入媚黑电影影像志的月度放映计划</h2>
+          <p>每月一封邮件，包含新片解析、幕后访谈摘要与所在城市的放映场次。不推送广告，可随时退订。</p>
+        </div>
+        <form class="cta-form" id="joinForm" novalidate>
+          <label class="sr" for="joinEmail">邮箱地址</label>
+          <input id="joinEmail" type="email" placeholder="你的邮箱，例如 film@example.com" required>
+          <button class="btn btn-primary" type="submit">订阅月度放映日历</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>媚黑电影影像志</h4>
+        <p>一份持续更新的跨文化影像档案，记录肤色叙事在银幕上的每一次进步与犹疑。内容涵盖片单导览、幕后解析、创作者访谈与放映日历。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">影像主张</a></li>
+          <li><a href="#library">片单导览</a></li>
+          <li><a href="#insight">幕后解析</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>主题标签</h4>
+        <ul>
+          <li><a href="#library">跨文化选角</a></li>
+          <li><a href="#insight">深肤色布光</a></li>
+          <li><a href="#people">创作者访谈</a></li>
+          <li><a href="#join">放映日历</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与合作</h4>
+        <p>合作邮箱：hello@meihefilm.example<br>策展咨询：周一至周五 10:00–18:00<br>更新日期：2026 年 12 月 3 日</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 媚黑电影影像志 · 内容仅供影像文化交流与学习参考</span>
+      <span class="footer-links-inline">
+        <a href="#top">回到顶部</a>
+        <a href="#library">片单导览</a>
+        <a href="#join">订阅计划</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 片单筛选 + 搜索 */
+  var grid = document.getElementById('filmGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.film-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('filmSearch');
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-tabs button'));
+  var activeFilter = 'all';
+
+  function applyFilters(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var typeOK = activeFilter === 'all' || card.getAttribute('data-type') === activeFilter;
+      var text = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var queryOK = !q || text.indexOf(q) !== -1;
+      var show = typeOK && queryOK;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      activeFilter = btn.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+  searchInput.addEventListener('input', applyFilters);
+
+  /* 点赞 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var countEl = likeBtn.querySelector('span');
+      var n = parseInt(likeBtn.getAttribute('data-likes'), 10) || 0;
+      var liked = likeBtn.classList.toggle('liked');
+      n = liked ? n + 1 : n - 1;
+      likeBtn.setAttribute('data-likes', n);
+      countEl.textContent = n;
+      showToast(liked ? '已为这部影片点亮喜欢' : '已取消喜欢');
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var faved = favBtn.classList.toggle('faved');
+      favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      favBtn.textContent = faved ? '★' : '☆';
+      var titlePart = favBtn.getAttribute('aria-label').replace('收藏','');
+      showToast(faved ? '已将《' + titlePart + '》加入收藏' : '已取消收藏');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var joinForm = document.getElementById('joinForm');
+  var joinEmail = document.getElementById('joinEmail');
+  var formMsg = document.getElementById('formMsg');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = (joinEmail.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      formMsg.textContent = '请输入有效的邮箱地址后再提交。';
+      joinEmail.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，放映日历将发送至 ' + val + '。';
+    joinForm.reset();
+    showToast('已加入月度放映计划');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  var ticking = false;
+  function onScroll(){
+    if(!ticking){
+      window.requestAnimationFrame(function(){
+        toTop.classList.toggle('show', window.scrollY > 480);
+        ticking = false;
+      });
+      ticking = true;
+    }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilters();
+})();
+</script>
+
+</body>
+  </html>
